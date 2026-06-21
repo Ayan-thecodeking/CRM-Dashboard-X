@@ -11,7 +11,7 @@
       "id": 2,
       "title": "David White",
       "value": 3858,
-      "stage": "negotiation",
+      "stage": "starts_conversation",
       "createdAt": "2026-05-23T09:00:00.000Z"
     },
     {
@@ -109,7 +109,7 @@
       "id": 16,
       "title": "James Robinson",
       "value": 21471,
-      "stage": "negotiation",
+      "stage": "starts_conversation",
       "createdAt": "2026-06-20T09:00:00.000Z"
     },
     {
@@ -123,14 +123,14 @@
       "id": 18,
       "title": "William Rodriguez",
       "value": 2668,
-      "stage": "negotiation",
+      "stage": "starts_conversation",
       "createdAt": "2026-05-20T09:00:00.000Z"
     },
     {
       "id": 19,
       "title": "Daniel Lee",
       "value": 16858,
-      "stage": "negotiation",
+      "stage": "starts_conversation",
       "createdAt": "2026-06-24T09:00:00.000Z"
     },
     {
@@ -165,7 +165,7 @@
       "id": 24,
       "title": "Amelia Williams",
       "value": 13108,
-      "stage": "negotiation",
+      "stage": "starts_conversation",
       "createdAt": "2026-05-24T09:00:00.000Z"
     },
     {
@@ -179,7 +179,7 @@
       "id": 26,
       "title": "Harper Lewis",
       "value": 18095,
-      "stage": "negotiation",
+      "stage": "starts_conversation",
       "createdAt": "2026-06-20T09:00:00.000Z"
     },
     {
@@ -200,7 +200,7 @@
       "id": 29,
       "title": "Charles Robinson",
       "value": 3986,
-      "stage": "negotiation",
+      "stage": "starts_conversation",
       "createdAt": "2026-06-26T09:00:00.000Z"
     },
     {
@@ -249,7 +249,7 @@
       "id": 36,
       "title": "Anthony White",
       "value": 23105,
-      "stage": "negotiation",
+      "stage": "starts_conversation",
       "createdAt": "2026-06-19T09:00:00.000Z"
     },
     {
@@ -270,7 +270,7 @@
       "id": 39,
       "title": "John Jackson",
       "value": 18650,
-      "stage": "negotiation",
+      "stage": "starts_conversation",
       "createdAt": "2026-05-17T09:00:00.000Z"
     },
     {

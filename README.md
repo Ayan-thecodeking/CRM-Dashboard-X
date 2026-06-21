@@ -101,21 +101,3 @@ directly.
   reproducibility) — enough volume to meaningfully exercise pagination, sorting, and
   filtering rather than a token 3-5 rows.
 
-## Known Trade-offs / Things I'd Revisit With More Time
-
-- The create-deal modal has basic required-field validation only, per the assignment
-  scope — no duplicate detection, no async validation.
-- The modal doesn't trap focus (Tab can escape to the page behind it). Escape-to-close
-  is implemented; full focus trapping wasn't, to keep scope reasonable for a take-home.
-- Drag-and-drop uses an optimistic update with rollback on failure (see `moveDeal` in
-  `src/stores/deals.js`) — if the PATCH request fails, the card visually reverts to its
-  original column and an error message is shown.
-
-## Screenshots
-
-_Add screenshots here after running the app locally:_
-
-- `docs/screenshot-workspace.png` — Workspace summary
-- `docs/screenshot-deals.png` — Deals Kanban board
-- `docs/screenshot-ibs.png` — Partners → IBs table
-- `docs/screenshot-dark.png` — Dark mode
