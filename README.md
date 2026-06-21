@@ -97,7 +97,5 @@ directly.
   Negotiation). Adding a stage is a one-line change to `STAGES` in `src/stores/deals.js`.
 - **Auth** is out of scope — there's no login flow; the app assumes a single authenticated
   user.
-- **db.json** is seeded with 40 deals and 86 IBs (randomly generated, seeded for
-  reproducibility) — enough volume to meaningfully exercise pagination, sorting, and
-  filtering rather than a token 3-5 rows.
+- **db.json** is populated with 40 deals and 86 IBs — enough volume to meaningfully exercise pagination, sorting, and filtering rather than a token 3-5 rows.
 
